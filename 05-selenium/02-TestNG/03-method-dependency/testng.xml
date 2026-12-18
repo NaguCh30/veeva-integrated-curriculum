@@ -1,0 +1,7 @@
+<suite name="DependencyMethodSuite">
+    <test name="DependencyMethodTests">
+        <classes>
+            <class name="tests.MethodDependency"/>
+        </classes>
+    </test>
+</suite>

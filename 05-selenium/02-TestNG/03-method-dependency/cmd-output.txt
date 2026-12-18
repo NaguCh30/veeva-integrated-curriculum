@@ -1,0 +1,9 @@
+Logged in!
+Products page displayed!
+Add to cart button clicked for BackPack!
+Product added!
+
+===============================================
+DependencyMethodSuite
+Total tests run: 4, Passes: 4, Failures: 0, Skips: 0
+===============================================
