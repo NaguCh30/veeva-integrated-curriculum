@@ -1,0 +1,21 @@
+Hard Assertion: Title verified successfully!
+Hard Assertion: Element Displayed!
+
+java.lang.AssertionError: Hard Assertion: Failed Intentionally!
+Expected :false
+Actual   :true
+
+Soft Assertion: Title verified successfully!
+Soft Assertion: Element Displayed!
+Soft Assertion: Next statements...
+Soft Assertion: Failed intentionally...
+
+java.lang.AssertionError: The following asserts failed:
+	Soft Assertion: Failed Intentionally!
+Expected :false
+Actual   :true
+
+===============================================
+Default Suite
+Total tests run: 2, Passes: 0, Failures: 2, Skips: 0
+===============================================
