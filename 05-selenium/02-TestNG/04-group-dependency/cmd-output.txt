@@ -1,0 +1,23 @@
+Entered username: 'standard_user'
+Entered password: 'secret_sauce'
+Clicked on login button.
+
+Logged in!
+
+Clicked on add button!
+Product added to the cart!
+
+Cart page verified and contains products!
+
+Clicked on checkout button!
+Entered first name: 'Nagu'
+Entered last name: 'Chavala'
+Entered postal code: '534101'
+Clicked on continue button!
+Clicked on finish button!
+Checkout process completed!
+
+===============================================
+Shopping Suite
+Total tests run: 5, Passes: 5, Failures: 0, Skips: 0
+===============================================
