@@ -1,0 +1,7 @@
+<suite name="AnnotationsSuite">
+    <test name="AnnotationsTest">
+        <classes>
+            <class name="tests.AnnotationsPractice"/>
+        </classes>
+    </test>
+</suite>

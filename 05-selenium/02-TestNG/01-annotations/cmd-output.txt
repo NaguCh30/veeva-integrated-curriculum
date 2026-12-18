@@ -1,0 +1,17 @@
+Executing Before Suite: 'beforeSuite()'
+Executing Before Test: 'beforeTest()'
+Executing Before Class: 'beforeClass()'
+Executing Before Method: 'beforeMethod()'
+Executing Test Method 1
+Executing After Method: 'afterMethod()
+Executing Before Method: 'beforeMethod()'
+Executing Test Method 2
+Executing After Method: 'afterMethod()
+Executing After Class: 'afterClass()'
+Executing After Test: 'afterTest()'
+Executing After Suite: 'afterSuite()'
+
+===============================================
+AnnotationsSuite
+Total tests run: 2, Passes: 2, Failures: 0, Skips: 0
+===============================================
