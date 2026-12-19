@@ -1,0 +1,36 @@
+Username entered: standard_user
+Password entered: secret_sauce
+Login button clicked.
+Login success!
+
+Username entered: locked_out_user
+Password entered: secret_sauce
+Login button clicked.
+Login Failed!
+
+java.lang.AssertionError:
+Expected :true
+Actual   :false
+
+Username entered: invalid_user
+Password entered: invalid_password
+Login button clicked.
+Login Failed!
+
+java.lang.AssertionError:
+Expected :true
+Actual   :false
+
+Username entered: standard_user
+Password entered: invalid_password
+Login button clicked.
+Login Failed!
+
+java.lang.AssertionError:
+Expected :true
+Actual   :false
+
+===============================================
+Parameterization DataProvider Suite
+Total tests run: 4, Passes: 1, Failures: 3, Skips: 0
+===============================================

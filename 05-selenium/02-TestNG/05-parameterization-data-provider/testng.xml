@@ -1,0 +1,7 @@
+<suite name="Parameterization DataProvider Suite">
+    <test name="Login Test">
+        <classes>
+            <class name="tests.DataProviderParameterization"/>
+        </classes>
+    </test>
+</suite>
