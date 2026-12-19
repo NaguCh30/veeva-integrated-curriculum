@@ -1,0 +1,16 @@
+Chrome Browser Launched.
+Username entered: standard_user
+Password entered: secret_sauce
+Login Button Clicked!
+Login Success!
+
+Edge Browser Launched.
+Username entered: standard_user
+Password entered: secret_sauce
+Login Button Clicked!
+Login Success!
+
+===============================================
+Parameterization XML Suite
+Total tests run: 2, Passes: 2, Failures: 0, Skips: 0
+===============================================

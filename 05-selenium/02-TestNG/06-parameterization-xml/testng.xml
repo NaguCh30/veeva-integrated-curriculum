@@ -1,0 +1,23 @@
+<suite name="Parameterization XML Suite">
+
+    <parameter name="username" value="standard_user"/>
+    <parameter name="password" value="secret_sauce"/>
+
+    <test name="Chrome Browser Testing">
+
+        <parameter name="browser" value="chrome"/>
+
+        <classes>
+            <class name="tests.ParameterizationXML"/>
+        </classes>
+    </test>
+
+    <test name="Edge Browser Testing">
+
+        <parameter name="browser" value="edge"/>
+
+        <classes>
+            <class name="tests.ParameterizationXML"/>
+        </classes>
+    </test>
+</suite>
