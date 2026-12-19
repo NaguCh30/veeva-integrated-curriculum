@@ -1,0 +1,25 @@
+Started test context: My Test
+Test started: passedTest
+Test started: failedTest
+Test started: skippedTest
+Finished test context: My Test
+Passed Tests Count: 1
+Failed Tests Count: 1
+Skipped Tests Count: 1
+Executing Test: 'passedTest()'
+Test Passed: passedTest
+Executing Test: 'failedTest()'
+Test Failed: failedTest
+
+java.lang.AssertionError: Test Failed!
+Expected :true
+Actual   :false
+
+Test Skipped: skippedTest
+
+Test ignored.
+
+===============================================
+Listener Suite
+Total tests run: 3, Passes: 1, Failures: 1, Skips: 1
+===============================================

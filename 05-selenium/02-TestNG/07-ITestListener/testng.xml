@@ -1,0 +1,12 @@
+<suite name="Listener Suite">
+
+    <listeners>
+        <listener class-name="tests.MyListener"/>
+    </listeners>
+
+    <test name="My Test">
+        <classes>
+            <class name="tests.MyTestClass"/>
+        </classes>
+    </test>
+</suite>
